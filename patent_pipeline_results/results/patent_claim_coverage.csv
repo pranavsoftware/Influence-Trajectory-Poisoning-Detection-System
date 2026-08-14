@@ -1,0 +1,18 @@
+Claim,Coverage,Section,Novelty Confidence
+1 - Trajectory Detection,✅ Full,"§3, §4",Low-medium
+2 - TracIn-style approximation,✅ Full,§3,Dependent
+3 - Time-series anomaly detect.,✅ Full,§4,Dependent
+4 - Quarantine remedial action,✅ Full,§7,Dependent
+5 - Lineage recording,✅ Full,§7,Dependent
+9 - Estimation-stability,✅ Full,§5,Medium-high
+10 - ≥3 projection bases,✅ Full,§5,Dependent
+11 - UMAP/lower-dim embedding,✅ Full,§6,Dependent
+12 - Density-based clustering,✅ Full,§6,Dependent
+13 - Composite score,⚠ Partial - recalibrated,§6,Prototype
+14 - FPR calibration,⚠ Partial - clean holdout only,§6,Prototype
+15 - Closed-loop system,⚠ Partial,"§2,§7",Medium
+16 - Cross-modal influence,⚠ Partial,—,High
+17 - Approx. unlearning,⚠ Partial,§7,Prototype
+18 - Fingerprint lineage match,✅ Full,§8,High
+19 - Recursive provenance,✅ Full,§8,High
+20 - Calibration subsystem,⚠ Partial - recalibrated,§6,Prototype

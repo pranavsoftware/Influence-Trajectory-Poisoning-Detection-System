@@ -1,0 +1,5 @@
+Stage,Precision,Recall,F1,FPR,Notes
+Claim 1 - Trajectory (Threshold),0.039,0.077,0.051,0.101,90th percentile static threshold
+Claims 13/14 - Composite + Calibration,0.035,0.025,0.029,0.045,Target FPR ≤ 0.05
+Claims 15/17 - Counterfactual Quarantine,—,—,—,—,"3 TP confirmed, 83 FP quarantined"
+Claims 18/19 - Recursive Lineage Match,0.529,0.900,0.667,0.800,Cosine Sim Threshold = 0.7

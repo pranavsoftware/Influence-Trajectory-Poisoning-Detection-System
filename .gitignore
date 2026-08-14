@@ -1,0 +1,24 @@
+# Large data files
+data/
+patent_pipeline_results.zip
+
+# Model checkpoints (large binary files - >44MB each)
+models/checkpoints/
+**/models/checkpoints/
+*.pt
+*.pth
+
+# Python virtual environment
+poison_env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
